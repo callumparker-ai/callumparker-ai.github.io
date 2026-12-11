@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>How my business runs on AI | Callum Parker</title>
-<meta name="description" content="A case study: more than 80 automated jobs on Claude run most of the day-to-day work of an online trading education business.">
+<meta name="description" content="A case study: more than 80 automated jobs, built with Claude, behind an online trading education business.">
 <style>
   :root {
     --ink: #14181f;
@@ -99,69 +99,78 @@
   <a class="back" href="./">&larr; Callum Parker</a>
   <header>
     <h1>How my business runs on AI</h1>
-    <p class="lead">A case study of the system I built for CMP Trading Room, the online trading education business I founded in 2017. More than 80 automated jobs and about 350 scripts on Claude now run most of its day-to-day work.</p>
+    <p class="lead">I started CMP Trading Room in 2017. It's an online trading education business: a live show every weekday, a paid members' room, a course and a Discord. I used to do most of the work behind it by hand. Then I built more than 80 automated jobs with Claude, mostly Claude Code, and they save me at least 20 hours a week. This is how it fits together.</p>
   </header>
 
   <section class="stats" aria-label="Key numbers">
     <div class="stat"><b>80+</b><span>automated jobs</span></div>
     <div class="stat"><b>~350</b><span>scripts</span></div>
-    <div class="stat"><b>~30 hrs</b><span>saved every week</span></div>
-    <div class="stat"><b>~$70</b><span>a month to run</span></div>
+    <div class="stat"><b>20+ hrs</b><span>saved every week</span></div>
+    <div class="stat"><b>~$70</b><span>of API use a month</span></div>
   </section>
 
-  <h2>The shape of it</h2>
-  <div class="diagram"><svg viewBox="0 0 720 420" role="img" aria-label="Diagram: Discord is the control panel; the studio PC and a cloud server run the jobs; both talk to outside services"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker><marker id="ahot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><rect class="grp" x="10" y="10" width="220" height="400" rx="12"/><text class="glabel" x="24" y="32">DISCORD (MY PHONE)</text><rect class="grp" x="260" y="10" width="210" height="190" rx="12"/><text class="glabel" x="274" y="32">STUDIO PC</text><rect class="grp" x="260" y="215" width="210" height="195" rx="12"/><text class="glabel" x="274" y="237">CLOUD SERVER</text><rect class="grp" x="500" y="10" width="210" height="400" rx="12"/><text class="glabel" x="514" y="32">OUTSIDE SERVICES</text><rect class="box" x="30" y="50" width="180" height="44" rx="8"/><text x="120.0" y="68.5" text-anchor="middle">#inbox</text><text x="120.0" y="84.5" text-anchor="middle" class="small">I drop a task in plain words</text><rect class="box hot" x="30" y="175" width="180" height="54" rx="8"/><text x="120.0" y="190.5" text-anchor="middle">Approve cards</text><text x="120.0" y="206.5" text-anchor="middle" class="small">nothing public without</text><text x="120.0" y="222.5" text-anchor="middle" class="small">my yes</text><rect class="box" x="30" y="320" width="180" height="44" rx="8"/><text x="120.0" y="338.5" text-anchor="middle">ACTION alerts</text><text x="120.0" y="354.5" text-anchor="middle" class="small">one line when I'm needed</text><rect class="box" x="280" y="46" width="170" height="38" rx="8"/><text x="365.0" y="69.5" text-anchor="middle">OBS recording</text><rect class="box" x="280" y="108" width="170" height="72" rx="8"/><text x="365.0" y="132.5" text-anchor="middle">PC jobs</text><text x="365.0" y="148.5" text-anchor="middle" class="small">stream set-up, clips, recaps,</text><text x="365.0" y="164.5" text-anchor="middle" class="small">thumbnails, uploads</text><rect class="box" x="280" y="250" width="170" height="36" rx="8"/><text x="365.0" y="272.5" text-anchor="middle">Discord bot</text><rect class="box" x="280" y="300" width="170" height="36" rx="8"/><text x="365.0" y="322.5" text-anchor="middle">Task and notes store</text><rect class="box" x="280" y="352" width="170" height="44" rx="8"/><text x="365.0" y="370.5" text-anchor="middle">Server jobs</text><text x="365.0" y="386.5" text-anchor="middle" class="small">members, payments, reports</text><rect class="box" x="520" y="170" width="170" height="92" rx="8"/><text x="605.0" y="196.5" text-anchor="middle">YouTube</text><text x="605.0" y="212.5" text-anchor="middle">Stripe and Whop</text><text x="605.0" y="228.5" text-anchor="middle">WordPress</text><text x="605.0" y="244.5" text-anchor="middle">Claude API</text><path class="arrow" d="M365 84 V106"/><path class="arrow" d="M210 72 H240 V268 H278"/><path class="arrow" d="M365 286 V298"/><path class="arrow" d="M450 318 C488 318 488 150 452 150"/><path class="arrow hot" d="M280 132 C250 132 240 190 212 196"/><path class="arrow hot" d="M212 214 C246 214 254 166 278 162"/><path class="arrow" d="M280 170 H250 V336 H214"/><path class="arrow" d="M280 374 H262 V352 H214"/><path class="arrow" d="M450 128 C490 128 490 200 518 205"/><path class="arrow" d="M450 374 C495 374 495 250 518 245"/></svg></div>
-  <p class="sub">The live system holds member data, payment connections and keys, so its code stays private. Three of its parts are published as standalone, tested projects: <a href="https://github.com/callumparker2903-bit/shorts-rule-gate">shorts-rule-gate</a>, <a href="https://github.com/callumparker2903-bit/youtube-quota-guard">youtube-quota-guard</a> and <a href="https://github.com/callumparker2903-bit/claude-cost-logger">claude-cost-logger</a>.</p>
+  <h2>How I build</h2>
+  <p>I'm not a trained developer. I decide what to build, direct Claude Code, review what it makes and test it in real use, every day. Most of it is Python and PowerShell, talking to YouTube, Discord, Stripe, Whop, WordPress, OBS and Claude.</p>
+
+  <h2>Three parts you can open</h2>
+  <p>I can't share the code for the whole system, because it holds member data, payment connections and keys. So I pulled three parts out, cleaned them up and put them on GitHub with tests.</p>
   <ul class="plain">
-    <li><b>The studio PC</b> runs everything near the live show: the morning stream set-up, recording, clips and Shorts, recap videos, thumbnails and YouTube uploads.</li>
-    <li><b>A cloud server</b> runs the Discord bot and the jobs that must always be up: member access, payments through Stripe and Whop, reports and trade records.</li>
-    <li><b>Discord</b> is the control panel. I approve, assign and get told things there, mostly from my phone.</li>
+    <li><a href="https://github.com/callumparker2903-bit/shorts-rule-gate">shorts-rule-gate</a>: checks every Short against my 10-rule rulebook, free checks first, AI checks last.</li>
+    <li><a href="https://github.com/callumparker2903-bit/youtube-quota-guard">youtube-quota-guard</a>: meters every YouTube API call and keeps units back for the live stream.</li>
+    <li><a href="https://github.com/callumparker2903-bit/claude-cost-logger">claude-cost-logger</a>: logs every Claude API call by script and job, with a daily spend line.</li>
   </ul>
 
-  <h2>A weekday, start to finish</h2>
+  <h2>The big picture</h2>
+  <div class="diagram"><svg viewBox="0 0 720 420" role="img" aria-label="Diagram: Discord is the control panel; the studio PC and a cloud server run the jobs; both talk to outside services"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker><marker id="ahot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><rect class="grp" x="10" y="10" width="220" height="400" rx="12"/><text class="glabel" x="24" y="32">DISCORD</text><rect class="grp" x="260" y="10" width="210" height="190" rx="12"/><text class="glabel" x="274" y="32">STUDIO PC</text><rect class="grp" x="260" y="215" width="210" height="195" rx="12"/><text class="glabel" x="274" y="237">CLOUD SERVER</text><rect class="grp" x="500" y="10" width="210" height="400" rx="12"/><text class="glabel" x="514" y="32">OUTSIDE SERVICES</text><rect class="box" x="30" y="50" width="180" height="44" rx="8"/><text x="120.0" y="68.5" text-anchor="middle">#inbox</text><text x="120.0" y="84.5" text-anchor="middle" class="small">I drop a task in plain words</text><rect class="box hot" x="30" y="175" width="180" height="54" rx="8"/><text x="120.0" y="190.5" text-anchor="middle">Approve cards</text><text x="120.0" y="206.5" text-anchor="middle" class="small">nothing public without</text><text x="120.0" y="222.5" text-anchor="middle" class="small">my yes</text><rect class="box" x="30" y="320" width="180" height="44" rx="8"/><text x="120.0" y="338.5" text-anchor="middle">ACTION alerts</text><text x="120.0" y="354.5" text-anchor="middle" class="small">one line when I'm needed</text><rect class="box" x="280" y="46" width="170" height="38" rx="8"/><text x="365.0" y="69.5" text-anchor="middle">OBS recording</text><rect class="box" x="280" y="108" width="170" height="72" rx="8"/><text x="365.0" y="132.5" text-anchor="middle">PC jobs</text><text x="365.0" y="148.5" text-anchor="middle" class="small">stream set-up, clips, recaps,</text><text x="365.0" y="164.5" text-anchor="middle" class="small">thumbnails, uploads</text><rect class="box" x="280" y="250" width="170" height="36" rx="8"/><text x="365.0" y="272.5" text-anchor="middle">Discord bot</text><rect class="box" x="280" y="300" width="170" height="36" rx="8"/><text x="365.0" y="322.5" text-anchor="middle">Task and notes store</text><rect class="box" x="280" y="352" width="170" height="44" rx="8"/><text x="365.0" y="370.5" text-anchor="middle">Server jobs</text><text x="365.0" y="386.5" text-anchor="middle" class="small">members, payments, reports</text><rect class="box" x="520" y="170" width="170" height="92" rx="8"/><text x="605.0" y="196.5" text-anchor="middle">YouTube</text><text x="605.0" y="212.5" text-anchor="middle">Stripe and Whop</text><text x="605.0" y="228.5" text-anchor="middle">WordPress</text><text x="605.0" y="244.5" text-anchor="middle">Claude API</text><path class="arrow" d="M365 84 V106"/><path class="arrow" d="M210 72 H240 V268 H278"/><path class="arrow" d="M365 286 V298"/><path class="arrow" d="M450 318 C488 318 488 150 452 150"/><path class="arrow hot" d="M280 132 C250 132 240 190 212 196"/><path class="arrow hot" d="M212 214 C246 214 254 166 278 162"/><path class="arrow" d="M280 170 H250 V336 H214"/><path class="arrow" d="M280 374 H262 V352 H214"/><path class="arrow" d="M450 128 C490 128 490 200 518 205"/><path class="arrow" d="M450 374 C495 374 495 250 518 245"/></svg></div>
+  <p>It runs in three places.</p>
+  <ul class="plain">
+    <li><b>My studio PC</b> does everything around the live show: setting up the stream, recording, cutting clips, recap videos, thumbnails and uploads.</li>
+    <li><b>A cloud server</b> runs the things that need to be on all the time: the Discord bot, member access, payments through Stripe and Whop, reports and trade records.</li>
+    <li><b>Discord</b> is where I run it from. Tasks go in, Approve cards come back.</li>
+  </ul>
+
+  <h2>Things that went wrong, and what I changed</h2>
+  <ul class="plain">
+    <li><b>The night I ran out of YouTube quota.</b> A batch job changed 45 thumbnails in one evening, hit a YouTube limit I didn't know about, then burned through the whole day's API quota. Now every call is counted, the live stream always has quota held back for it, and the first limit error stops the run. That fix is youtube-quota-guard.</li>
+    <li><b>Picking an AI model by guesswork.</b> I ran Claude Haiku and Claude Sonnet on the same clips. Haiku flagged 49 chart changes, Sonnet flagged 6. They only agreed on 88 out of 131, which wasn't close enough, so that check stays on Sonnet.</li>
+    <li><b>A check that did my job twice.</b> I had an automatic privacy check on every recap. I review every recap myself anyway, so I turned it off and kept a switch to run it when I want it.</li>
+  </ul>
+
+  <h2>How I set it up</h2>
+  <article class="card">
+    <h3>Each AI looks after its own patch</h3>
+    <p>I don't have one AI doing everything. There are separate Claude Code chats for the PC, the server and the website, and each one works as the agent for its own patch. If one needs something from another, it leaves a short note, a bit like a handover between shifts. That way no two of them change the same thing.</p>
+  </article>
+  <article class="card">
+    <h3>My to-do list is a Discord channel</h3>
+    <p>When I think of something, I type it into a private Discord channel. The bot files it under the chat that should do it. That chat picks it up, notes progress in the thread and marks it done.</p>
+  </article>
+  <article class="card">
+    <h3>I stay in charge</h3>
+    <p>Nothing public goes out without me pressing Approve. When something needs a decision from me, I get one line starting with ACTION, not a wall of text. If something I've approved fails, it's retried for up to 48 hours and I'm told once, rather than my phone buzzing every time. Every job also checks in when it runs, and a daily check tells me if one didn't.</p>
+  </article>
+  <article class="card">
+    <h3>Cheap checks first</h3>
+    <p>AI costs money, so the free checks go first. A clip has to pass the basic rules, like length and no dead air, before I pay for an AI to look at it. Every API call is logged, so I know what each job costs me. The API side uses about $70 a month, and the credit that comes with my Claude plan covers it.</p>
+  </article>
+  <article class="card">
+    <h3>The same rules for every agent</h3>
+    <p>Back up a file before you change it. No heavy jobs while I'm recording. Don't pop windows up on my screen. Don't delete anything without asking. They're the rules I'd give a person, so I gave them to the AI.</p>
+  </article>
+
+  <h2>A normal weekday</h2>
   <ol class="steps">
-    <li><b>The night before:</b> tomorrow's YouTube live broadcast is created and scheduled.</li>
-    <li><b>Morning:</b> a job writes the stream title from the day's big US news (CPI, FOMC, jobs data) or the overnight move, and builds the thumbnail from a real chart capture.</li>
-    <li><b>Live:</b> OBS records everything, in landscape and vertical. Recording events start and stop the jobs that follow, so nothing is started by hand.</li>
-    <li><b>After the show:</b> the members' replay is uploaded unlisted, a recap video is made, and the best moments are cut into Shorts.</li>
-    <li><b>Approvals:</b> each Short and recap arrives in Discord as a card with an Approve button. Only approved items are posted, at set times.</li>
-    <li><b>Evening:</b> if the recording or the members' Zoom room is still running, I get one message. It never stops anything itself.</li>
+    <li>The night before, tomorrow's YouTube live stream is already scheduled.</li>
+    <li>In the morning a job writes the title from the day's big US news, like CPI or a Fed meeting, and builds the thumbnail from a real chart.</li>
+    <li>I go live. OBS records everything, and when the recording stops, the next jobs start on their own. I don't have to start them by hand.</li>
+    <li>After the show, the members' replay goes up unlisted, a recap video gets made and the best moments get cut into Shorts.</li>
+    <li>Anything public lands in Discord as a card with an Approve button. If I don't approve it, it doesn't go out.</li>
+    <li>If I've left the recording or the Zoom room running in the evening, I get one message. It doesn't switch anything off for me. That part's still my job.</li>
   </ol>
 
-  <h2>Design choices</h2>
-  <article class="card">
-    <h3>Several AI agents, each owning one area</h3>
-    <p>Separate Claude agents own the studio PC, the server and the website. They never edit each other's areas. When one needs something from another, it leaves a short note in a shared inbox and the owner picks it up, so nothing gets changed twice.</p>
-  </article>
-  <article class="card">
-    <h3>A task inbox in Discord</h3>
-    <p>I drop a task into a private channel in plain words. The bot files it with a category and the agent that should do it. Each agent lists its own open tasks, posts progress in the task's thread and marks it done, and the bot keeps an open-task summary up to date.</p>
-  </article>
-  <article class="card">
-    <h3>People stay in charge</h3>
-    <p>Anything public needs my Approve card. Decisions that need me arrive as one line starting with ACTION. If an approved job fails, it retries quietly for up to 48 hours and reports once.</p>
-  </article>
-  <article class="card">
-    <h3>Cheap checks first, and knowing it ran</h3>
-    <p>Free rule checks run before any AI check, so AI money only goes on items that could pass. Every API call is logged by job with a daily spend line. Every job reports a heartbeat, and a daily self-check flags anything that didn't run.</p>
-  </article>
-  <article class="card">
-    <h3>House rules built in</h3>
-    <p>Every agent follows the same rules: back up a file before editing it, no heavy jobs while recording, background jobs never pop up on screen, nothing deleted without asking, and processes stopped only by their exact id.</p>
-  </article>
-
-  <h2>What went wrong, and what changed</h2>
-  <ul class="plain">
-    <li><b>The thumbnail limit night.</b> A batch job changed 45 thumbnails in one evening, hit YouTube's limit, then used up the whole day's API quota. Now every call is metered, essential jobs have units held back, and the first limit error stops the run. That became youtube-quota-guard.</li>
-    <li><b>Model choice by testing.</b> I ran Claude Haiku and Claude Sonnet side by side on the same clips. Haiku flagged 49 chart changes against Sonnet's 6, so that check runs on Sonnet.</li>
-    <li><b>Removing work, not just adding it.</b> I switched off an automatic privacy check on recaps because I review every recap anyway, and kept a switch to run it on request.</li>
-  </ul>
-
-  <h2>How I build</h2>
-  <p>I decide what to build, direct Claude Code to write it, then review it and test it in real use. Most of the code is Python and PowerShell, talking to the YouTube, Discord, Stripe, Whop, WordPress, OBS and Claude APIs.</p>
-
   <footer>
-    <p><a href="./">More about me</a> | <a href="https://www.linkedin.com/in/callum-parker1997/">LinkedIn</a> | <a href="https://github.com/callumparker2903-bit">GitHub</a></p>
+    <p>Happy to talk through any of it. The easiest way to reach me is on <a href="https://www.linkedin.com/in/callum-parker1997/">LinkedIn</a>.</p>
+    <p><a href="./">More about me</a> | <a href="https://github.com/callumparker2903-bit">GitHub</a></p>
   </footer>
 </main>
 </body>
