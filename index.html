@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Callum Parker | AI automation</title>
+<meta name="description" content="Callum Parker builds AI automation for real businesses: more than 80 automated jobs on Claude, saving about 30 hours a week.">
+<style>
+  :root {
+    --ink: #14181f;
+    --muted: #586070;
+    --line: #e3e6eb;
+    --bg: #fbfbfa;
+    --card: #ffffff;
+    --accent: #1d4ed8;
+    --accent-soft: #eef2ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #eef0f3;
+      --muted: #a3abb8;
+      --line: #2a303a;
+      --bg: #12151a;
+      --card: #181c22;
+      --accent: #7ea2ff;
+      --accent-soft: #1c2436;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 72px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 56px 0 16px; }
+  h3 { font-size: 1.15rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  .lead { font-size: 1.2rem; color: var(--ink); max-width: 36em; }
+  .sub { color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 10px; text-decoration: none; font-weight: 600;
+    border: 1px solid var(--accent); color: var(--accent); background: transparent;
+  }
+  .btn.primary { background: var(--accent); color: var(--bg); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 40px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .stat b { display: block; font-size: 1.6rem; line-height: 1.2; }
+  .stat span { color: var(--muted); font-size: 0.92rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin-bottom: 14px; }
+  .card p { color: var(--muted); }
+  .card p:last-child { margin-bottom: 0; }
+  .tag { display: inline-block; font-size: 0.8rem; font-weight: 600; color: var(--accent); background: var(--accent-soft);
+         border-radius: 999px; padding: 2px 10px; margin-bottom: 10px; }
+  ul.plain { padding-left: 20px; margin: 0; }
+  ul.plain li { margin-bottom: 8px; }
+  .intro { display: flex; gap: 24px; align-items: center; margin-bottom: 12px; }
+  .intro img { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; flex: none; border: 1px solid var(--line); }
+  .intro h1 { margin: 0; }
+  figure { margin: 16px 0 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+  figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+  @media (max-width: 640px) {
+    main { padding-top: 36px; }
+    h1 { font-size: 2rem; }
+    .intro { gap: 16px; }
+    .intro img { width: 84px; height: 84px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="intro">
+      <img src="callum.jpg" alt="Callum Parker" width="112" height="112">
+      <h1>Callum Parker</h1>
+    </div>
+    <p class="lead">I build AI automation for real businesses, starting with my own. More than 80 automated jobs on Claude now run most of the day-to-day work of the business I founded.</p>
+    <p class="sub">Based in Newark, Nottinghamshire, UK. Open to AI automation and AI operations roles, remote first.</p>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/callum-parker1997/">LinkedIn</a>
+      <a class="btn" href="https://github.com/callumparker2903-bit">GitHub</a>
+    </div>
+  </header>
+
+  <section class="stats" aria-label="Key numbers">
+    <div class="stat"><b>80+</b><span>automated jobs</span></div>
+    <div class="stat"><b>~350</b><span>scripts</span></div>
+    <div class="stat"><b>~30 hrs</b><span>saved every week</span></div>
+    <div class="stat"><b>~$70</b><span>a month to run</span></div>
+  </section>
+
+  <h2>What I've built</h2>
+
+  <article class="card">
+    <span class="tag">Content engine</span>
+    <h3>From live stream to Shorts, recaps and replays</h3>
+    <p>When my daily live stream ends, a job finds the best moments, cuts them into vertical Shorts, ranks them and writes the captions. It also builds a recap video with chapters and uploads the members' replay. Two Shorts go out every day, each one approved by me first.</p>
+    <p>Every Short is checked against a 10-rule rulebook before I see it: free checks first, AI checks last, stopping at the first failure. <a href="https://github.com/callumparker2903-bit/shorts-rule-gate">See a cut-down version on GitHub</a>.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag">Live stream</span>
+    <h3>A YouTube broadcast that sets itself up</h3>
+    <p>Each weekday a job creates and schedules the live broadcast, writes the title from the day's big US news (CPI, FOMC, jobs data) and builds the thumbnail from a real chart capture. Every YouTube API call is metered, so the channel never runs out of its daily quota and the live stream always has units held back for it. <a href="https://github.com/callumparker2903-bit/youtube-quota-guard">Quota guard on GitHub</a>.</p>
+    <figure>
+      <img src="live-thumbnail.jpg" alt="A live stream thumbnail: CPI 8:30 ET, the level 26,750, the question Lost it. Retake it?, a real price chart and Callum's photo" width="1280" height="720" loading="lazy">
+      <figcaption>Built by the morning job for the CPI day stream on 10 Dec 2026: the event, the key level and a real chart capture.</figcaption>
+    </figure>
+  </article>
+
+  <article class="card">
+    <span class="tag">Control</span>
+    <h3>AI that asks before it acts</h3>
+    <p>Nothing public goes out without an Approve card in Discord. Failed jobs retry quietly for up to 48 hours and report once. Every Claude API call is logged by job, with a daily spend line, and models are chosen by side-by-side tests. In one test Haiku flagged 49 chart changes against Sonnet's 6, so that check runs on Sonnet. <a href="https://github.com/callumparker2903-bit/claude-cost-logger">Cost logger on GitHub</a>.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag">Operations</span>
+    <h3>Several AI agents, one business</h3>
+    <p>Separate Claude agents own separate areas (the PC and studio, the server and Discord bot, the website) and pass work to each other as short notes, so no two change the same thing. I drop tasks into a Discord channel and each agent picks up its own, notes progress and marks it done.</p>
+  </article>
+
+  <h2>How I work</h2>
+  <ul class="plain">
+    <li>Find the slow, manual part of the business, build a working version in days and test it in real use.</li>
+    <li>Then make it reliable: people approve anything public, checks run before anything goes out, files are backed up before changes, and every job's cost is tracked.</li>
+    <li>Remove work as well as add it. I switched off an automatic privacy check because I already review every recap, and kept a switch to run it when needed.</li>
+    <li>I write my code with AI (Claude Code) and review and test it myself.</li>
+  </ul>
+
+  <h2>Background</h2>
+  <ul class="plain">
+    <li><b>Founder and Director, CMP Trading Room</b> (2017 to now). An online trading education business: daily live streams, a paid members' room, a course and a community.</li>
+    <li><b>Graduate Project Manager</b> on two SAP warehouse projects, for Bentley Motors and Warburtons.</li>
+  </ul>
+
+  <footer>
+    <p>Want to talk? The quickest way to reach me is on <a href="https://www.linkedin.com/in/callum-parker1997/">LinkedIn</a>.</p>
+  </footer>
+
+</main>
+</body>
+</html>
