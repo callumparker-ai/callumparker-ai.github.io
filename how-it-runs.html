@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>How my business runs on AI | Callum Parker</title>
-<meta name="description" content="A case study: more than 80 automated jobs, built with Claude, behind an online trading education business.">
+<meta name="description" content="A case study: the AI automations, built with Claude, behind an online trading education business.">
 <style>
   :root {
     --ink: #14181f;
@@ -50,7 +50,7 @@
     border: 1px solid var(--accent); color: var(--accent); background: transparent;
   }
   .btn.primary { background: var(--accent); color: var(--bg); }
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 40px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 40px; }
   .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
   .stat b { display: block; font-size: 1.6rem; line-height: 1.2; }
   .stat span { color: var(--muted); font-size: 0.92rem; }
@@ -73,7 +73,7 @@
     h1 { font-size: 2rem; }
     .intro { gap: 16px; }
     .intro img { width: 84px; height: 84px; }
-    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stats { grid-template-columns: repeat(2, 1fr); } .stat:last-child { grid-column: 1 / -1; }
   }
 </style>
 <style>
@@ -99,14 +99,13 @@
   <a class="back" href="./">&larr; Callum Parker</a>
   <header>
     <h1>How my business runs on AI</h1>
-    <p class="lead">I started CMP Trading Room in 2017. It's an online trading education business: a live show every weekday, a paid members' room, a course and a Discord. I used to do most of the work behind it by hand. Then I built more than 80 automated jobs with Claude, mostly Claude Code, and they save me at least 20 hours a week. This is how it fits together.</p>
+    <p class="lead">I started CMP Trading Room in 2017. It's an online trading education business: a live show every weekday, a paid members' room, a course and a Discord. I used to do most of the work behind it by hand. Then I started automating it with Claude, mostly Claude Code, and that now saves me at least 20 hours a week. This is how it fits together.</p>
   </header>
 
   <section class="stats" aria-label="Key numbers">
-    <div class="stat"><b>80+</b><span>automated jobs</span></div>
-    <div class="stat"><b>~350</b><span>scripts</span></div>
+    <div class="stat"><b>80+</b><span>automations</span></div>
     <div class="stat"><b>20+ hrs</b><span>saved every week</span></div>
-    <div class="stat"><b>Every job</b><span>cost tracked</span></div>
+    <div class="stat"><b>Every AI call</b><span>cost tracked</span></div>
   </section>
 
   <h2>How I build</h2>
@@ -121,7 +120,7 @@
   </ul>
 
   <h2>The big picture</h2>
-  <div class="diagram"><svg viewBox="0 0 720 420" role="img" aria-label="Diagram: Discord is the control panel; the studio PC and a cloud server run the jobs; both talk to outside services"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker><marker id="ahot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><rect class="grp" x="10" y="10" width="220" height="400" rx="12"/><text class="glabel" x="24" y="32">DISCORD</text><rect class="grp" x="260" y="10" width="210" height="190" rx="12"/><text class="glabel" x="274" y="32">STUDIO PC</text><rect class="grp" x="260" y="215" width="210" height="195" rx="12"/><text class="glabel" x="274" y="237">CLOUD SERVER</text><rect class="grp" x="500" y="10" width="210" height="400" rx="12"/><text class="glabel" x="514" y="32">OUTSIDE SERVICES</text><rect class="box" x="30" y="50" width="180" height="44" rx="8"/><text x="120.0" y="68.5" text-anchor="middle">#inbox</text><text x="120.0" y="84.5" text-anchor="middle" class="small">I drop a task in plain words</text><rect class="box hot" x="30" y="175" width="180" height="54" rx="8"/><text x="120.0" y="190.5" text-anchor="middle">Approve cards</text><text x="120.0" y="206.5" text-anchor="middle" class="small">nothing public without</text><text x="120.0" y="222.5" text-anchor="middle" class="small">my yes</text><rect class="box" x="30" y="320" width="180" height="44" rx="8"/><text x="120.0" y="338.5" text-anchor="middle">ACTION alerts</text><text x="120.0" y="354.5" text-anchor="middle" class="small">one line when I'm needed</text><rect class="box" x="280" y="46" width="170" height="38" rx="8"/><text x="365.0" y="69.5" text-anchor="middle">OBS recording</text><rect class="box" x="280" y="108" width="170" height="72" rx="8"/><text x="365.0" y="132.5" text-anchor="middle">PC jobs</text><text x="365.0" y="148.5" text-anchor="middle" class="small">stream set-up, clips, recaps,</text><text x="365.0" y="164.5" text-anchor="middle" class="small">thumbnails, uploads</text><rect class="box" x="280" y="250" width="170" height="36" rx="8"/><text x="365.0" y="272.5" text-anchor="middle">Discord bot</text><rect class="box" x="280" y="300" width="170" height="36" rx="8"/><text x="365.0" y="322.5" text-anchor="middle">Task and notes store</text><rect class="box" x="280" y="352" width="170" height="44" rx="8"/><text x="365.0" y="370.5" text-anchor="middle">Server jobs</text><text x="365.0" y="386.5" text-anchor="middle" class="small">members, payments, reports</text><rect class="box" x="520" y="170" width="170" height="92" rx="8"/><text x="605.0" y="196.5" text-anchor="middle">YouTube</text><text x="605.0" y="212.5" text-anchor="middle">Stripe and Whop</text><text x="605.0" y="228.5" text-anchor="middle">WordPress</text><text x="605.0" y="244.5" text-anchor="middle">Claude API</text><path class="arrow" d="M365 84 V106"/><path class="arrow" d="M210 72 H240 V268 H278"/><path class="arrow" d="M365 286 V298"/><path class="arrow" d="M450 318 C488 318 488 150 452 150"/><path class="arrow hot" d="M280 132 C250 132 240 190 212 196"/><path class="arrow hot" d="M212 214 C246 214 254 166 278 162"/><path class="arrow" d="M280 170 H250 V336 H214"/><path class="arrow" d="M280 374 H262 V352 H214"/><path class="arrow" d="M450 128 C490 128 490 200 518 205"/><path class="arrow" d="M450 374 C495 374 495 250 518 245"/></svg></div>
+  <div class="diagram"><svg viewBox="0 0 720 420" role="img" aria-label="Diagram: Discord is the control panel; the studio PC and a cloud server run the automations; both talk to outside services"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker><marker id="ahot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><rect class="grp" x="10" y="10" width="220" height="400" rx="12"/><text class="glabel" x="24" y="32">DISCORD</text><rect class="grp" x="260" y="10" width="210" height="190" rx="12"/><text class="glabel" x="274" y="32">STUDIO PC</text><rect class="grp" x="260" y="215" width="210" height="195" rx="12"/><text class="glabel" x="274" y="237">CLOUD SERVER</text><rect class="grp" x="500" y="10" width="210" height="400" rx="12"/><text class="glabel" x="514" y="32">OUTSIDE SERVICES</text><rect class="box" x="30" y="50" width="180" height="44" rx="8"/><text x="120.0" y="68.5" text-anchor="middle">#inbox</text><text x="120.0" y="84.5" text-anchor="middle" class="small">I drop a task in plain words</text><rect class="box hot" x="30" y="175" width="180" height="54" rx="8"/><text x="120.0" y="190.5" text-anchor="middle">Approve cards</text><text x="120.0" y="206.5" text-anchor="middle" class="small">nothing public without</text><text x="120.0" y="222.5" text-anchor="middle" class="small">my yes</text><rect class="box" x="30" y="320" width="180" height="44" rx="8"/><text x="120.0" y="338.5" text-anchor="middle">ACTION alerts</text><text x="120.0" y="354.5" text-anchor="middle" class="small">one line when I'm needed</text><rect class="box" x="280" y="46" width="170" height="38" rx="8"/><text x="365.0" y="69.5" text-anchor="middle">OBS recording</text><rect class="box" x="280" y="108" width="170" height="72" rx="8"/><text x="365.0" y="132.5" text-anchor="middle">PC tasks</text><text x="365.0" y="148.5" text-anchor="middle" class="small">stream set-up, clips, recaps,</text><text x="365.0" y="164.5" text-anchor="middle" class="small">thumbnails, uploads</text><rect class="box" x="280" y="250" width="170" height="36" rx="8"/><text x="365.0" y="272.5" text-anchor="middle">Discord bot</text><rect class="box" x="280" y="300" width="170" height="36" rx="8"/><text x="365.0" y="322.5" text-anchor="middle">Task and notes store</text><rect class="box" x="280" y="352" width="170" height="44" rx="8"/><text x="365.0" y="370.5" text-anchor="middle">Server tasks</text><text x="365.0" y="386.5" text-anchor="middle" class="small">members, payments, reports</text><rect class="box" x="520" y="170" width="170" height="92" rx="8"/><text x="605.0" y="196.5" text-anchor="middle">YouTube</text><text x="605.0" y="212.5" text-anchor="middle">Stripe and Whop</text><text x="605.0" y="228.5" text-anchor="middle">WordPress</text><text x="605.0" y="244.5" text-anchor="middle">Claude API</text><path class="arrow" d="M365 84 V106"/><path class="arrow" d="M210 72 H240 V268 H278"/><path class="arrow" d="M365 286 V298"/><path class="arrow" d="M450 318 C488 318 488 150 452 150"/><path class="arrow hot" d="M280 132 C250 132 240 190 212 196"/><path class="arrow hot" d="M212 214 C246 214 254 166 278 162"/><path class="arrow" d="M280 170 H250 V336 H214"/><path class="arrow" d="M280 374 H262 V352 H214"/><path class="arrow" d="M450 128 C490 128 490 200 518 205"/><path class="arrow" d="M450 374 C495 374 495 250 518 245"/></svg></div>
   <p>It runs in three places.</p>
   <ul class="plain">
     <li><b>My studio PC</b> does everything around the live show: setting up the stream, recording, cutting clips, recap videos, thumbnails and uploads.</li>
@@ -131,7 +130,7 @@
 
   <h2>Things that went wrong, and what I changed</h2>
   <ul class="plain">
-    <li><b>The night I ran out of YouTube quota.</b> A batch job changed 45 thumbnails in one evening, hit a YouTube limit I didn't know about, then burned through the whole day's API quota. Now every call is counted, the live stream always has quota held back for it, and the first limit error stops the run. That fix is youtube-quota-guard.</li>
+    <li><b>The night I ran out of YouTube quota.</b> An automation changed 45 thumbnails in one evening, hit a YouTube limit I didn't know about, then burned through the whole day's API quota. Now every call is counted, the live stream always has quota held back for it, and the first limit error stops the run. That fix is youtube-quota-guard.</li>
     <li><b>Picking an AI model by guesswork.</b> I ran Claude Haiku and Claude Sonnet on the same clips. Haiku flagged 49 chart changes, Sonnet flagged 6. They only agreed on 88 out of 131, which wasn't close enough, so that check stays on Sonnet.</li>
     <li><b>A check that did my job twice.</b> I had an automatic privacy check on every recap. I review every recap myself anyway, so I turned it off and kept a switch to run it when I want it.</li>
   </ul>
@@ -147,11 +146,11 @@
   </article>
   <article class="card">
     <h3>I stay in charge</h3>
-    <p>Nothing public goes out without me pressing Approve. When something needs a decision from me, I get one line starting with ACTION, not a wall of text. If something I've approved fails, it's retried for up to 48 hours and I'm told once, rather than my phone buzzing every time. Every job also checks in when it runs, and a daily check tells me if one didn't.</p>
+    <p>Nothing public goes out without me pressing Approve. When something needs a decision from me, I get one line starting with ACTION, not a wall of text. If something I've approved fails, it's retried for up to 48 hours and I'm told once, rather than my phone buzzing every time. Every automation also checks in when it runs, and a daily check tells me if one didn't.</p>
   </article>
   <article class="card">
     <h3>Cheap checks first</h3>
-    <p>AI costs money, so the free checks go first. A clip has to pass the basic rules, like length and no dead air, before I pay for an AI to look at it. Every API call is logged, so I know what each job costs me.</p>
+    <p>AI costs money, so the free checks go first. A clip has to pass the basic rules, like length and no dead air, before I pay for an AI to look at it. Every API call is logged, so I know what each automation costs me.</p>
   </article>
   <article class="card">
     <h3>The same rules for every agent</h3>
@@ -161,8 +160,8 @@
   <h2>A normal weekday</h2>
   <ol class="steps">
     <li>The night before, tomorrow's YouTube live stream is already scheduled.</li>
-    <li>In the morning a job writes the title from the day's big US news, like CPI or a Fed meeting, and builds the thumbnail from a real chart.</li>
-    <li>I go live. OBS records everything, and when the recording stops, the next jobs start on their own. I don't have to start them by hand.</li>
+    <li>In the morning an automation writes the title from the day's big US news, like CPI or a Fed meeting, and builds the thumbnail from a real chart.</li>
+    <li>I go live. OBS records everything, and when the recording stops, the next steps start on their own. I don't have to start them by hand.</li>
     <li>After the show, the members' replay goes up unlisted, a recap video gets made and the best moments get cut into Shorts.</li>
     <li>Anything public lands in Discord as a card with an Approve button. If I don't approve it, it doesn't go out.</li>
     <li>If I've left the recording or the Zoom room running in the evening, I get one message. It doesn't switch anything off for me. That part's still my job.</li>

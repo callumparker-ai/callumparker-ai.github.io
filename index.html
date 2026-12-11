@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Callum Parker | AI automation</title>
-<meta name="description" content="Callum Parker builds AI automation for real businesses: more than 80 automated jobs on Claude, saving at least 20 hours a week.">
+<meta name="description" content="Callum Parker builds AI automation for real businesses: live streams, video and approvals run with Claude, saving at least 20 hours a week.">
 <style>
   :root {
     --ink: #14181f;
@@ -49,7 +49,7 @@
     border: 1px solid var(--accent); color: var(--accent); background: transparent;
   }
   .btn.primary { background: var(--accent); color: var(--bg); }
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 40px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 40px; }
   .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
   .stat b { display: block; font-size: 1.6rem; line-height: 1.2; }
   .stat span { color: var(--muted); font-size: 0.92rem; }
@@ -72,7 +72,7 @@
     h1 { font-size: 2rem; }
     .intro { gap: 16px; }
     .intro img { width: 84px; height: 84px; }
-    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stats { grid-template-columns: repeat(2, 1fr); } .stat:last-child { grid-column: 1 / -1; }
   }
 </style>
 </head>
@@ -84,7 +84,7 @@
       <img src="callum.jpg" alt="Callum Parker" width="112" height="112">
       <h1>Callum Parker</h1>
     </div>
-    <p class="lead">I build AI automation for real businesses, starting with my own. More than 80 automated jobs on Claude now run most of the day-to-day work of the business I founded.</p>
+    <p class="lead">I build AI automation for real businesses, starting with the one I founded. It sets up my daily live show, cuts the recordings into short videos and checks each one against my rules before I approve it.</p>
     <p class="sub">Based in Newark, Nottinghamshire, UK. Open to AI automation and AI operations roles, remote first.</p>
     <div class="links">
       <a class="btn primary" href="https://www.linkedin.com/in/callum-parker1997/">LinkedIn</a>
@@ -93,10 +93,9 @@
   </header>
 
   <section class="stats" aria-label="Key numbers">
-    <div class="stat"><b>80+</b><span>automated jobs</span></div>
-    <div class="stat"><b>~350</b><span>scripts</span></div>
+    <div class="stat"><b>80+</b><span>automations</span></div>
     <div class="stat"><b>20+ hrs</b><span>saved every week</span></div>
-    <div class="stat"><b>Every job</b><span>cost tracked</span></div>
+    <div class="stat"><b>Every AI call</b><span>cost tracked</span></div>
   </section>
 
   <h2>What I've built</h2>
@@ -104,24 +103,24 @@
   <article class="card">
     <span class="tag">Content engine</span>
     <h3>From live stream to Shorts, recaps and replays</h3>
-    <p>When my daily live stream ends, a job finds the best moments, cuts them into vertical Shorts, ranks them and writes the captions. It also builds a recap video with chapters and uploads the members' replay. Two Shorts go out every day, each one approved by me first.</p>
+    <p>When my daily live stream ends, an automation finds the best moments, cuts them into vertical Shorts, ranks them and writes the captions. It also builds a recap video with chapters and uploads the members' replay. Two Shorts go out every day, each one approved by me first.</p>
     <p>Every Short is checked against a 10-rule rulebook before I see it: free checks first, AI checks last, stopping at the first failure. <a href="https://github.com/callumparker2903-bit/shorts-rule-gate">See a cut-down version on GitHub</a>.</p>
   </article>
 
   <article class="card">
     <span class="tag">Live stream</span>
     <h3>A YouTube broadcast that sets itself up</h3>
-    <p>Each weekday a job creates and schedules the live broadcast, writes the title from the day's big US news (CPI, FOMC, jobs data) and builds the thumbnail from a real chart capture. Every YouTube API call is metered, so the channel never runs out of its daily quota and the live stream always has units held back for it. <a href="https://github.com/callumparker2903-bit/youtube-quota-guard">Quota guard on GitHub</a>.</p>
+    <p>Each weekday an automation creates and schedules the live broadcast, writes the title from the day's big US news (CPI, FOMC, jobs data) and builds the thumbnail from a real chart capture. Every YouTube API call is metered, so the channel never runs out of its daily quota and the live stream always has units held back for it. <a href="https://github.com/callumparker2903-bit/youtube-quota-guard">Quota guard on GitHub</a>.</p>
     <figure>
       <img src="live-thumbnail.jpg" alt="A live stream thumbnail: CPI 8:30 ET, the level 26,750, the question Lost it. Retake it?, a real price chart and Callum's photo" width="1280" height="720" loading="lazy">
-      <figcaption>Built by the morning job for the CPI day stream on 10 Dec 2026: the event, the key level and a real chart capture.</figcaption>
+      <figcaption>Built by the morning automation for the CPI day stream on 10 Dec 2026: the event, the key level and a real chart capture.</figcaption>
     </figure>
   </article>
 
   <article class="card">
     <span class="tag">Control</span>
     <h3>AI that asks before it acts</h3>
-    <p>Nothing public goes out without an Approve card in Discord. Failed jobs retry quietly for up to 48 hours and report once. Every Claude API call is logged by job, with a daily spend line, and models are chosen by side-by-side tests. In one test Haiku flagged 49 chart changes against Sonnet's 6, so that check runs on Sonnet. <a href="https://github.com/callumparker2903-bit/claude-cost-logger">Cost logger on GitHub</a>.</p>
+    <p>Nothing public goes out without an Approve card in Discord. Anything that fails is retried quietly for up to 48 hours and reported once. Every Claude API call is logged by automation, with a daily spend line, and models are chosen by side-by-side tests. In one test Haiku flagged 49 chart changes against Sonnet's 6, so that check runs on Sonnet. <a href="https://github.com/callumparker2903-bit/claude-cost-logger">Cost logger on GitHub</a>.</p>
   </article>
 
   <article class="card">
@@ -134,7 +133,7 @@
   <ul class="plain">
     <li>Find the slow, manual part of the business, build a working version in days and test it in real use.</li>
     <li>Turn daily routines into one press: one Stream Deck button starts the members' Zoom room and shares the stream view, another ends it all cleanly.</li>
-    <li>Then make it reliable: people approve anything public, checks run before anything goes out, files are backed up before changes, and every job's cost is tracked.</li>
+    <li>Then make it reliable: people approve anything public, checks run before anything goes out, files are backed up before changes, and the cost of each automation is tracked.</li>
     <li>Remove work as well as add it. I switched off an automatic privacy check because I already review every recap, and kept a switch to run it when needed.</li>
     <li>I write my code with AI (Claude Code) and review and test it myself.</li>
   </ul>
